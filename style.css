@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    width: 100%;
+    background-image:linear-gradient(to right, #0f0f0f, #0a0a0a) ;
+}
+.navebar-brand{
+    color: rgb(24, 21, 21)!important;
+}
+.nav-link{
+    color: rgb(20, 19, 19) !important;
+}
+.nav-link:hover{
+    color: #4fb1ac!important;
+}
+
+
+.welcome{
+   background-color: #e5e5e5;
+   text-align: center;
+    
+}
+#cards{
+    margin-top: 20px;
+    height: 100%;
+    background-color: #111418;
+}
+#footer{
+    text-align: center;
+    background-color: #e5e5e5;
+    height: 50px;
+}
+.navebar{
+    background-color: #0b0b0b;
+}
+#footers{
+    text-align: center;
+    background-color: #1b1a1a;
+    height: 50px;
+    color: #e5e5e5;
+}
+/* .map{
+    margin: 10px;
+    padding: 10px;
+  
+} */
+ .form{
+    margin: 40px;
+    padding: 40px;
+ }
